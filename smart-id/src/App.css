@@ -1,0 +1,150 @@
+
+.header {
+  background: #142e49;
+  color: white;
+  padding: 22px 30px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin: 5px 0 0;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  align-items: start;
+}
+
+.panel {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.panel h2 {
+  margin: 0 0 22px;
+  color: #142e49;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  color: #17212c;
+  font-size: 14px;
+}
+
+input[type="color"] {
+  height: 42px;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.preview {
+  text-align: center;
+  background: #e9eef4;
+}
+
+.preview canvas {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 480px;
+  margin: 25px auto;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px #00000020;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  background: #164679;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0e325a;
+}
+
+button:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+button.secondary {
+  background: #cbd5e1;
+  color: #334155;
+}
+
+.note {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 15px auto;
+    padding: 0 12px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .header {
+    padding: 18px;
+  }
+}
