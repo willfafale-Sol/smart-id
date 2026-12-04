@@ -1,0 +1,4 @@
+[build]
+  base = "smart-id"
+  command = "npm install --include=dev --no-audit --no-fund && npm run build"
+  publish = "dist"
